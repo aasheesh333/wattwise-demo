@@ -1021,7 +1021,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   letter-spacing: 0.04em;
 }
 .team-card h3 { margin-top: 1.1rem; font-size: 1.08rem; }
-.team-card > span {
+.team-card > span:not(.avatar) {
   display: block;
   margin-top: 0.25rem;
   font-size: 0.7rem;
@@ -1718,6 +1718,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 @media (max-width: 760px) {
+  /* 16px stops iOS Safari from zooming the page on field focus */
+  .field input,
+  .field select,
+  .field textarea,
+  .benefit-form input,
+  .benefit-form select,
+  .benefit-form textarea { font-size: 16px; }
   .hero-banner::before {
     background:
       linear-gradient(180deg, rgba(10, 42, 59, 0.92) 0%, rgba(10, 42, 59, 0.88) 55%, rgba(10, 42, 59, 0.72) 100%);
