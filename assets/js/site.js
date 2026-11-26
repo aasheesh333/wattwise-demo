@@ -36,9 +36,9 @@
     sweep();
   }
 
-  /* Number counters + stat bars */
+  /* Number counters */
   function formatCount(value, decimals) {
-    return value.toLocaleString("en-US", {
+    return value.toLocaleString("en-IN", {
       minimumFractionDigits: decimals,
       maximumFractionDigits: decimals
     });
@@ -48,40 +48,36 @@
     var target = parseFloat(el.getAttribute("data-count"));
     var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
     var suffix = el.getAttribute("data-suffix") || "";
+    var prefix = el.getAttribute("data-prefix") || "";
     if (isNaN(target)) return;
-    if (reduce) { el.textContent = formatCount(target, decimals) + suffix; return; }
+    if (reduce) { el.textContent = prefix + formatCount(target, decimals) + suffix; return; }
     var start = performance.now();
-    var duration = 1500;
+    var duration = 1400;
     function tick(now) {
       var p = Math.min(1, (now - start) / duration);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = formatCount(target * eased, decimals) + suffix;
+      el.textContent = prefix + formatCount(target * eased, decimals) + suffix;
       if (p < 1) requestAnimationFrame(tick);
-      else el.textContent = formatCount(target, decimals) + suffix;
+      else el.textContent = prefix + formatCount(target, decimals) + suffix;
     }
     requestAnimationFrame(tick);
   }
 
-  var stats = document.querySelectorAll(".stat");
+  var counters = document.querySelectorAll("[data-count]");
   if (!("IntersectionObserver" in window)) {
-    stats.forEach(function (s) {
-      s.classList.add("is-in");
-      s.querySelectorAll("[data-count]").forEach(runCounter);
-    });
+    counters.forEach(runCounter);
   } else {
-    var statObs = new IntersectionObserver(function (entries) {
+    var countObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        var stat = entry.target;
-        stat.classList.add("is-in");
-        stat.querySelectorAll("[data-count]").forEach(runCounter);
-        statObs.unobserve(stat);
+        runCounter(entry.target);
+        countObs.unobserve(entry.target);
       });
-    }, { threshold: 0.35 });
-    stats.forEach(function (s) { statObs.observe(s); });
+    }, { threshold: 0.4 });
+    counters.forEach(function (el) { countObs.observe(el); });
   }
 
-  /* Enquiry form (demo only) */
+  /* Main enquiry form (demo only) */
   var form = document.getElementById("enquiryForm");
   var success = document.getElementById("formSuccess");
   if (form) {
@@ -107,31 +103,18 @@
     }
   }
 
-  /* Newsletter (demo only) */
-  var news = document.getElementById("newsForm");
-  if (news) {
-    news.addEventListener("submit", function (e) {
+  /* Short "get benefit" form (demo only) */
+  var quick = document.getElementById("quickForm");
+  if (quick) {
+    quick.addEventListener("submit", function (e) {
       e.preventDefault();
-      if (!news.checkValidity()) { news.reportValidity(); return; }
-      var note = document.getElementById("newsNote");
+      if (!quick.checkValidity()) { quick.reportValidity(); return; }
+      var note = document.getElementById("quickSuccess");
       if (note) {
-        note.textContent = "You're on the list. Demo only — nothing was sent.";
-        note.style.color = "var(--lime)";
+        note.classList.add("is-visible");
+        note.focus({ preventScroll: true });
       }
-      news.reset();
+      quick.reset();
     });
-  }
-
-  /* Small hero pointer tilt on the live card */
-  var card = document.querySelector(".hero-card");
-  if (card && !reduce && window.matchMedia("(hover: hover)").matches) {
-    var hero = document.querySelector(".hero");
-    hero.addEventListener("pointermove", function (e) {
-      var r = hero.getBoundingClientRect();
-      var x = (e.clientX - r.left) / r.width - 0.5;
-      var y = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = "perspective(900px) rotateY(" + (x * 5) + "deg) rotateX(" + (-y * 5) + "deg)";
-    });
-    hero.addEventListener("pointerleave", function () { card.style.transform = ""; });
   }
 })();

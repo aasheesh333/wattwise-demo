@@ -2,174 +2,177 @@
 
 Demo concept. Fictional brand, illustrative names, logos, testimonials and metrics.
 
-**Brand:** WattWise — Power consulting
+**Brand:** WattWise — Power Consulting
 **Tagline:** Lower power costs. Zero compliance surprises.
+**Visual language:** orange `#eb7734`, deep teal `#0a6791`, navy `#0a2a3b`, charcoal `#313131`, white base.
 **Audience:** Data centres, hotels, hospitals, IT parks, commercial real estate, manufacturing.
 **Differentiator:** Utility insiders working client-side; fee linked to verified savings; audit-to-closure in one engagement.
 
 ---
 
-## 1. Home — Hero
+## 1. Top bar + header
+
+**Top bar:** Power consulting · Pan-India · hello@wattwise.in · +91 22 4000 0000
+**Nav:** Home · Services · About · Blog · Contact
+**Header CTA:** Get free audit
+
+---
+
+## 2. Home — hero
 
 **Eyebrow:** Power consulting · Pan-India
-
-**H1:**
-Pay less for power.
-Stay *compliant.*
-
-**Subcopy:** WattWise is the power consulting partner for data centres, hotels, hospitals, IT parks and industry. We audit the bill, fix the leaks and handle the discom — so savings show up and compliance stays clean.
-
-**CTA 1:** Get a free bill review
-**CTA 2:** Explore our services
-
+**H1:** Building partnerships that *power your success.*
+**Sub:** WattWise helps data centres, hotels, hospitals, IT parks and industry cut electricity costs, fix billing errors and close compliance gaps — with utility-grade expertise on your side of the table.
+**CTA 1:** Get a free energy audit
+**CTA 2:** Our services
 **Proof row:** ★★★★★ 4.9/5 client rating · 500+ audits delivered · ₹40 Cr+ saved for clients
 
-**Hero card:** Typical engagement — 18% lower bill, range 14–22%, first 90 days.
+**Stat rail:** 100+ years combined experience · 500+ audits & assessments · ₹40 Cr+ annual savings unlocked · 1.2 GW open access facilitated
 
 ---
 
-## 2. Trust strip
+## 3. Welcome / intro
 
-**Label:** Trusted across
+**Kicker:** WattWise Power Consulting
+**H2:** Welcome to WattWise
 
-MERIDIAN Hotels · NEXUS Data Centres · SANJEEVANI Hospitals · ORBIT IT Parks · CRESTLINE Realty · ARJUN Industries
+At WattWise, we bring together **over 100 years of collective industry experience** across power distribution, commercial operations and regulatory affairs. Our leadership team has spent decades inside India's discoms — Reliance Energy, Adani Electricity and state utilities — and now works exclusively for the businesses paying the bills.
+
+We specialise in a comprehensive range of services designed to **optimise energy usage, reduce costs and ensure compliance** with industry standards and regulations. Whether you run a data centre, a hotel chain, a hospital or an industrial unit, our solutions are built around your load profile, your tariff and your risk.
+
+**Service list:**
+- Power infrastructure design & supply solutions
+- Electricity bill optimization with discom liaison
+- Comprehensive energy audits & electricity safety audits
+- Regulatory compliance & closure services
+- Solar power, open access and EV charging
+
+**CTAs:** About WattWise · View all services
+**Collage:** electrical panel audit · data centre hall · client signing agreement
 
 ---
 
-## 3. Testimonials
+## 4. Why choose us
 
-**Heading:** Trusted when the *stakes are high.*
+**Eyebrow:** Why choose us
+**H2:** Industry-leading expertise, trusted across India
+**Sub:** Innovative solutions, seamless integration, proven results — delivered for businesses pan India.
 
-**Note:** CFOs, facility heads and promoters call us when the bill is too high and the compliance risk is too real. ★★★★★ 4.9/5 average client rating
+1. **Industry-leading expertise** — With decades of experience at some of the largest power companies, our directors offer unmatched knowledge in energy efficiency, power distribution and legal compliance.
+2. **Custom solutions** — We specialise in the specific energy challenges of data centres, hotels, hospitals, developers, IT parks and restaurant chains — where reliability and cost control are paramount.
+3. **Comprehensive energy strategy** — From bill optimization and energy audits to solar power, open access and EV solutions, we help you reduce costs, enhance sustainability and maintain compliance.
+4. **Legal & compliance assurance** — Our expertise ensures your business remains in full compliance with all regulatory requirements, protecting you from costly penalties and inefficiencies.
 
-**Feature quote:** "WattWise found ₹2.1 crore of billing errors in our first 60 days. They handled every discom conversation and we haven't seen a repeat since."
-— Rajesh Menon, CFO, Meridian Hotels · ₹2.1 Cr recovered
+---
 
-**Quote 2:** "Our contract demand was 30% higher than it needed to be. WattWise right-sized it, negotiated with the discom and cut our fixed charges without touching uptime."
+## 5. Services
+
+**Eyebrow:** Our services
+**H2:** Empowering your business with tailored power solutions
+**Sub:** Five connected practices. One accountable partner — from the meter to the boardroom.
+
+### 01 — Comprehensive energy audits & electricity safety audits
+Ensure efficiency, safety and compliance with expert energy and electrical safety audits across your facility.
+**Result:** Audit-ready in 3–4 weeks
+
+### 02 — Electricity bill optimization
+Liaison with MSEDCL, Adani Electricity and other discoms — including application processing, documentation, compliance and site inspection coordination.
+**Result:** 14–22% average reduction
+
+### 03 — Power infrastructure design & supply solutions
+Design and installation of power distribution networks for efficient energy management — from HT connection to substation.
+**Result:** Single-window delivery
+
+### 04 — Regulatory compliance & closure services
+Ensuring seamless compliance and timely closure for regulatory requirements — with documentation that survives an audit.
+**Result:** Closure-ready files
+
+### 05 — Eco-friendly power: solar, open access & EV charging
+Solar power, open access and electric vehicle charging — modelled for commercial return, not just sustainability reporting.
+**Result:** Up to 40% greener power
+
+**CTA card:** Not sure where the leak is? Send us last month's bill. We'll come back with the three biggest opportunities — free, within 48 hours.
+
+---
+
+## 6. Clients
+
+**H2:** Our esteemed and diverse clients
+**Sub:** Data centres, hospitality groups, hospitals, IT parks, developers and manufacturers across India.
+**Tiles:** MERIDIAN Hotels · NEXUS Data Centres · SANJEEVANI Hospitals · ORBIT IT Parks · CRESTLINE Realty · ARJUN Industries
+
+---
+
+## 7. Testimonials
+
+**Eyebrow:** Client stories
+**H2:** Trusted when the stakes are high
+**Sub:** CFOs, facility heads and promoters call us when the bill is too high and the compliance risk is too real.
+
+**1.** "WattWise found ₹2.1 crore of billing errors in our first 60 days. They handled every discom conversation and we haven't seen a repeat since."
+— Rajesh Menon, CFO, Meridian Hotels
+
+**2.** "Our contract demand was 30% higher than it needed to be. WattWise right-sized it, negotiated with the discom and cut our fixed charges without touching uptime."
 — Anita Kulkarni, Head of Facilities, Nexus Data Centres
 
-**Quote 3:** "They closed a three-year electrical safety observation in six weeks. The documentation was audit-ready on the first pass."
+**3.** "They closed a three-year electrical safety observation in six weeks. The documentation was audit-ready on the first pass."
 — Dr. Suresh Patel, Director, Sanjeevani Hospitals
 
 **Disclaimer:** Illustrative client stories for this demo. Names, companies and metrics are placeholders.
 
 ---
 
-## 4. Stats
+## 8. Get benefit now (form) + FAQ band
 
-**Heading:** The proof behind the promise
+**Form heading:** Get benefit now
+**Form sub:** Tell us what your power bill is doing. A partner will come back within one business day.
+**Fields:** First name · Last name · Phone number · Email address · Sector · Message
+**Button:** Submit enquiry
+**Note:** Demo only — this form does not send or store anything.
+**Success:** Thank you. In a live engagement a partner would reply within one business day with the three biggest opportunities in your bill.
 
-| Metric | Label |
-|---|---|
-| **100+ yrs** | Combined utility experience across our directors |
-| **500+** | Audits, assessments and bill reviews delivered |
-| **₹40 Cr+** | Annual savings unlocked for clients |
-| **1.2 GW** | Open access capacity facilitated |
+**FAQ heading:** Frequently asked questions
 
----
-
-## 5. Services (the five, same scope as the competitor)
-
-**Heading:** Five services. One *smaller bill.*
-
-### 01 — Electricity Bill Optimization
-We reconcile every line of your bill, correct the base calculation and take the recovery conversation to the discom.
-- Tariff and billing error review
-- Contract demand right-sizing
-- Discom liaison and recovery
-**Result:** 14–22% average bill reduction
-
-### 02 — Energy & Electricity Safety Audits
-Find the waste and the risk before an inspector or a breakdown does. Practical, prioritised and costed.
-- Energy and load audits
-- Electrical safety inspections
-- Loss and inefficiency action plan
-**Result:** Audit-ready in 3–4 weeks
-
-### 03 — Power Infrastructure Design & Supply
-HT/LT design, substations and equipment — specified, sourced and commissioned by people who know the grid.
-- HT/LT and substation design
-- Equipment sourcing and supply
-- Installation and commissioning
-**Result:** Single-window delivery
-
-### 04 — Regulatory Compliance & Closure
-Close fire, electrical and statutory observations with documentation that survives an audit.
-- Fire and electrical safety
-- Statutory closure support
-- Documentation and liaison
-**Result:** Closure-ready files
-
-### 05 — Solar, Open Access & EV Charging
-Greener power that also makes commercial sense — from feasibility to open access and charging infrastructure.
-- Solar feasibility and design
-- Open access and group captive
-- EV charging infrastructure
-**Result:** Up to 40% greener power
-
-**CTA card:** Not sure where the leak is? Send us last month's bill. We'll come back with the three biggest opportunities — free, in 48 hours.
+1. **How can I reduce my electricity bill by managing my sanctioned load and contract demand?** — Contract demand is capacity you reserve from the discom, and it drives a large part of your fixed charges. We compare 12 months of actual maximum demand against the contracted figure, then right-size the contract with the discom — keeping enough headroom for peak load while removing charges you never use.
+2. **What is open access in the context of electricity, and who can benefit from it?** — Open access lets a large consumer buy power from a generator or trader and have it delivered over the discom's network. Eligibility usually depends on connected load — commonly 1 MW and above, varying by state. The benefit is real only after wheeling, transmission, cross-subsidy and standby charges are modelled against your actual load profile.
+3. **How can power consumption optimization help reduce energy costs?** — Optimisation looks at where energy is actually consumed: load profile, power factor, transformer losses, HVAC and lighting schedules, and idle capacity. Fixing these reduces units consumed and often reduces peak demand too — which lowers both energy and demand charges.
+4. **How can an electrical audit help reduce energy consumption and lower electricity bills?** — An electrical safety and energy audit identifies inefficiencies, losses and non-compliance before they become penalties or breakdowns. You get a prioritised action plan with costs, owners and payback periods — so every rupee of investment is tied to a measurable saving or a closed risk.
 
 ---
 
-## 6. Why WattWise
+## 9. Team
 
-**Heading:** Utility-grade expertise. *Client-side loyalty.*
+**Eyebrow:** Meet our team
+**H2:** Dedicated professionals committed to your vision
+**Sub:** Senior practitioners, not account managers. The people who scope your engagement stay on it.
 
-**Note:** Most consultants learn your business on your dime. Our directors spent decades inside the utilities you negotiate with.
+- **Anil Deshmukh** — Managing Partner — 28 years across commercial and regulatory roles in a leading Maharashtra discom. Leads bill optimization and discom strategy. *Bill optimization · Discom liaison*
+- **Meera Iyer** — Head of Audits — 22 years in power systems, electrical safety and industrial energy management. Leads audit design and field delivery. *Energy audits · Safety compliance*
+- **Rohit Khanna** — Head of Regulatory — 25 years in discom compliance and statutory closure. Leads authority liaison, documentation and open-access filings. *Regulatory closure · Open access*
 
-1. **100+ years inside the system** — Commercial, regulatory and distribution experience across India's leading discoms — now working for you.
-2. **Fee linked to savings** — On bill-optimization mandates, our fee is tied to what we recover. If the savings aren't real, we don't win.
-3. **Audit-to-closure, one partner** — We don't hand you a report and disappear. The same team implements, documents and closes the loop.
-4. **Pan-India, on the ground** — Mumbai, Delhi NCR, Pune and Bengaluru — with discom relationships across major industrial states.
-
-**Badges:** Pan-India discom experience · MNRE-aligned solar advisory · Electrical safety auditors · Regulatory-grade documentation
+**Note:** Leadership profiles are illustrative for this demo.
 
 ---
 
-## 7. Client results
+## 10. Client results
 
-**Heading:** Proof, in *rupees.*
+**Eyebrow:** Client results
+**H2:** Proof, in rupees
+**Sub:** Three recent mandates. Three very different businesses. One common outcome: a smaller, cleaner power bill.
 
-**Hospitality — Mumbai:** ₹2.1 Cr recovered from billing errors. A 5-star hotel was paying for demand it never used. We rebuilt the billing basis and recovered three years of overcharges. → 18% lower energy cost · 60 days to first recovery
-
-**Data centre — Delhi NCR:** 22% cut in energy cost, zero downtime. A 12 MW data centre needed to cut costs without touching redundancy. We reworked contracts, power factor and open access. → 22% cost reduction · 99.99% uptime maintained
-
-**Healthcare — Pune:** Compliance closed in six weeks. A 300-bed hospital had open electrical safety observations. We documented, fixed and closed them without disrupting operations. → 6 weeks to closure · 0 operational disruption
+- **Hospitality · Mumbai — ₹2.1 Cr recovered from billing errors.** A 5-star hotel was paying for demand it never used. We rebuilt the billing basis and recovered three years of overcharges. → 18% lower energy cost · 60 days to first recovery
+- **Data centre · Delhi NCR — 22% cut in energy cost, zero downtime.** A 12 MW data centre needed to cut costs without touching redundancy. We reworked contracts, power factor and open access. → 22% cost reduction · 99.99% uptime maintained
+- **Healthcare · Pune — Compliance closed in six weeks.** A 300-bed hospital had open electrical safety observations. We documented, fixed and closed them without disrupting operations. → 6 weeks to closure · 0 operational disruption
 
 **Disclaimer:** Illustrative results. Actual outcomes depend on tariff, load and contract terms.
 
 ---
 
-## 8. Process
+## 11. Blog
 
-**Heading:** From bill to bank. *No surprises.*
-**Note:** Four steps, a named account lead and a written scope before any work starts.
-
-1. **Free bill review** — Send one bill. We return a written opportunity map within 48 hours.
-2. **Audit & diagnose** — Site visit, load study and a line-by-line reconciliation of charges.
-3. **Implement & liaise** — We handle the discom, vendors, filings and paperwork on your behalf.
-4. **Monitor & report** — Monthly savings report, compliance calendar and a named account lead.
-
-**Note:** No savings, no fee on bill-optimization mandates. Scope and fees agreed in writing before work starts.
-
----
-
-## 9. Sectors
-
-**Heading:** Built for businesses where power is the *second-largest cost.*
-
-- **Data centres** — Uptime-first energy strategy, open access and power factor correction.
-- **Hotels & resorts** — Tariff optimisation, demand management and guest-safe compliance.
-- **Hospitals** — Critical-power audits, safety closures and diesel-spend reduction.
-- **IT parks** — Common-area energy strategy and tenant billing reconciliation.
-- **Commercial real estate** — Load right-sizing, solar feasibility and green certification support.
-- **Manufacturing** — Open access, contract demand and power-quality diagnostics.
-
----
-
-## 10. Insights
-
-**Heading:** Notes from the *meter room.*
+**Eyebrow:** Our blog
+**H2:** Explore the latest in power and compliance
+**Sub:** Practical reads on tariffs, open access, solar and the rules that move your power bill.
 
 1. **The 7 line items we check before we touch your tariff** — Bill optimization · 6 min
 2. **Open access, explained without the jargon** — Open access · 5 min
@@ -178,71 +181,73 @@ Greener power that also makes commercial sense — from feasibility to open acce
 
 ---
 
-## 11. Closing CTA
+## 12. Closing CTA strip
 
-**Eyebrow:** Start with one bill
-**Heading:** Your next power bill could be *smaller.*
-**Body:** Send us last month's bill. We'll show you where the money is going — and what we'd do about it.
-**CTA:** Get a free bill review
-**Alt:** Or call +91 22 4000 0000 · hello@wattwise.in
+**H2:** Experience our personalised, top-notch service — designed just for you.
+**Sub:** One bill. Three opportunities. No obligation.
+**Button:** Contact us
 
 ---
 
-## 12. About page
+## 13. Footer
 
-**H1:** Built by people who have sat on *both sides* of the meter.
+**Brand line:** WattWise helps data centres, hotels, hospitals, IT parks and industry pay less for power and stay compliant — with utility-grade expertise on the client side of the table.
+
+**Company:** About us · Why choose us · Our team · Blog · Contact
+**Services:** Energy & safety audits · Bill optimization · Power infrastructure · Compliance & closure · Solar, open access & EV
+**Head office:** Level 7, One BKC, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400051 · hello@wattwise.in · +91 22 4000 0000
+
+**Disclaimer:** Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Forms are front-end only — nothing is stored or sent.
+
+---
+
+## 14. About page
+
+**H1:** Built by people who have sat on *both sides of the meter.*
 **Sub:** WattWise is an independent power consulting firm. Our directors spent decades inside India's distribution companies. Now they work for the businesses paying the bills.
 
-**Story heading:** The savings were hiding in *plain sight.*
-**Story:** After decades inside commercial, regulatory and distribution roles, our founders kept seeing the same pattern: well-run businesses overpaying for power because nobody had the time, the data or the discom relationships to challenge the bill. WattWise was built to be that challenge function. We combine utility-grade knowledge with a client-side mandate — no equipment commissions, no hidden vendor incentives, no reports that end in a filing cabinet.
+**Story:** The savings were hiding in plain sight. After decades inside commercial, regulatory and distribution roles, our founders kept seeing the same pattern: well-run businesses overpaying for power because nobody had the time, the data or the discom relationships to challenge the bill. WattWise was built to be that challenge function. We combine utility-grade knowledge with a client-side mandate — no equipment commissions, no hidden vendor incentives, no reports that end in a filing cabinet.
 
 **Vision:** Make power costs predictable and compliance effortless for every high-load business in India — so energy stops being a source of anxiety and starts being a managed line item.
-
 **Mission:** Put utility-grade expertise on the client's side of the table. Audit honestly, recover what is owed, design for the real load and close every compliance loop.
 
 **Values:** Evidence over estimates · Client-side, always · Compliance is non-negotiable · Savings you can audit
 
-**Leadership (illustrative):** Anil Deshmukh, Managing Partner · Meera Iyer, Head of Audits · Rohit Khanna, Head of Regulatory
-
 **Timeline:** 2016 founded in Mumbai · 2018 first 100 bill reviews · 2020 audit and compliance teams launch · 2023 open access and solar advisory crosses 1 GW · 2026 500+ audits, four offices
 
----
-
-## 13. Services page
-
-**H1:** Five services. One outcome: a *smaller, cleaner* power bill.
-**Section heading:** Most power problems are *paper problems.*
-**Section note:** Wrong tariff, inflated demand, unclaimed credits, incomplete safety files. We fix the paperwork, the physics and the relationship with the discom — in one engagement.
-
-Each service gets: description, six capability points, a result badge and a single CTA.
-
-**FAQs**
-1. How quickly can you review our bill?
-2. Do you work with all distribution companies?
-3. What does a bill optimization engagement cost?
-4. Can you help with open access or group captive?
-5. Do you handle compliance closures end to end?
+**Credentials:** Former discom commercial heads · Electrical safety audit practice · Solar and open-access advisory · Regulatory closure specialists · Written scope and evidence files
 
 ---
 
-## 14. Contact page
+## 15. Services page
 
-**H1:** Let's find the *money* in your power bill.
+**H1:** Our services — *five practices, one outcome.*
+**Section H2:** Most power problems are paper problems
+**Note:** Wrong tariff, inflated contract demand, unclaimed credits, incomplete safety files. We fix the paperwork, the physics and the relationship with the discom — in one engagement.
+
+Each service row carries: number, title, description, six capability points, a result badge and a single CTA.
+**FAQs:** five questions (bill review turnaround, discom coverage, engagement cost, open access, compliance closure).
+
+---
+
+## 16. Contact page
+
+**H1:** Let's find the *money in your power bill.*
 **Sub:** Send one recent bill. We'll come back with three opportunities, a clear scope and no obligation. A partner reads every enquiry.
 
 **Form fields:** Full name · Work email · Company · Phone (optional) · Sector · What do you need? · Average monthly electricity bill · Anything we should know? · Consent
-
-**Success message:** Request received. Thanks for reaching out. This is a demo, so no message was actually sent — but in a real engagement, a partner would reply within one business day with the three biggest opportunities we see in your bill.
+**Button:** Request free review
 
 **HQ:** Level 7, One BKC, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400051 · hello@wattwise.in · +91 22 4000 0000 · Monday–Friday, 9:00–18:00 IST
-
 **Promises:** A partner reads every enquiry · Reply within one business day · NDA available on request
+
+**What happens next:** We read the bill · We reply in a day · We scope the work · We deliver
 
 ---
 
-## 15. Microcopy standards
+## 17. Microcopy standards
 
 - Currency: ₹, lakh/crore (Indian conventions).
 - Numbers: never claim a guaranteed saving; use ranges and "typical" or "illustrative".
 - Compliance language: "audit-ready", "closure-ready", "documented trail" — not "guaranteed approval".
-- Every page ends with a single primary action: **Get a free bill review**.
+- Every page ends with a single primary action: **Get free audit**.

@@ -10,7 +10,7 @@
     { id: "home", label: "Home", href: "index.html" },
     { id: "services", label: "Services", href: "services.html" },
     { id: "about", label: "About", href: "about.html" },
-    { id: "insights", label: "Insights", href: "insights.html" },
+    { id: "insights", label: "Blog", href: "insights.html" },
     { id: "contact", label: "Contact", href: "contact.html" }
   ];
 
@@ -40,88 +40,81 @@
 
   if (headerMount) {
     headerMount.innerHTML = [
-      '<header class="site-header" id="siteHeader">',
-      '  <div class="header-progress" aria-hidden="true"><span id="scrollProgress"></span></div>',
-      '  <div class="container header-inner">',
+      '<div class="topbar">',
+      '  <div class="container topbar-inner">',
+      '    <span class="topbar-tag">Power consulting · Pan-India</span>',
+      '    <a href="mailto:hello@wattwise.in">' + icon("mail") + ' hello@wattwise.in</a>',
+      '    <a href="tel:+912240000000">' + icon("phone") + ' +91 22 4000 0000</a>',
+      '  </div>',
+      '</div>',
+      '<header class="masthead" id="siteHeader">',
+      '  <div class="container masthead-inner">',
       '    ' + brand(),
       '    <nav class="site-nav" aria-label="Primary">',
-      '      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">',
-      '        <span>Menu</span>',
-      '        ' + icon("menu", "icon--sm"),
+      '      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">',
+      '        <span>Menu</span>' + icon("menu", "icon--sm"),
       '      </button>',
-      '      <ul class="site-menu" id="site-menu" popover="auto">',
+      '      <ul class="site-menu" id="site-menu">',
       '        ' + navLinks,
-      '        <li><a class="menu-cta" href="contact.html">Free bill review ' + icon("arrow-up-right", "icon--sm") + '</a></li>',
+      '        <li><a class="menu-cta" href="contact.html">Get free audit</a></li>',
       '      </ul>',
       '    </nav>',
-      '    <div class="header-actions">',
-      '      <a class="header-phone" href="mailto:hello@wattwise.in">' + icon("mail", "icon--sm") + ' hello@wattwise.in</a>',
-      '      <a class="btn btn--lime btn--sm" href="contact.html">Free bill review ' + icon("arrow-up-right", "icon--sm") + '</a>',
+      '    <div class="header-cta">',
+      '      <a class="header-phone" href="tel:+912240000000">' + icon("phone-call", "icon--sm") + ' +91 22 4000 0000</a>',
+      '      <a class="btn btn--orange btn--sm" href="contact.html">Get free audit</a>',
       '    </div>',
       '  </div>',
       '</header>'
     ].join("\n");
 
     var header = document.getElementById("siteHeader");
-    var inner = header.querySelector(".header-inner");
+    var inner = header.querySelector(".masthead-inner");
+    var nav = header.querySelector(".site-nav");
     var menu = document.getElementById("site-menu");
-    var progress = document.getElementById("scrollProgress");
+    var button = header.querySelector(".menu-button");
 
-    function setCollapsed(collapsed) {
-      var wasOpen = false;
-      try { wasOpen = menu.matches(":popover-open"); } catch (err) { wasOpen = false; }
-      if (wasOpen) menu.hidePopover();
-      if (collapsed) {
-        menu.setAttribute("popover", "auto");
-      } else {
-        menu.removeAttribute("popover");
-      }
-      header.classList.toggle("is-wide", !collapsed);
-      if (wasOpen && collapsed) menu.showPopover();
+    function setOpen(open) {
+      menu.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", open ? "true" : "false");
     }
 
     function measure() {
-      var wasOpen = false;
-      try { wasOpen = menu.matches(":popover-open"); } catch (err) { wasOpen = false; }
-      if (wasOpen) menu.hidePopover();
-      menu.removeAttribute("popover");
-      header.classList.add("is-wide", "is-measuring");
+      header.classList.remove("is-compact");
+      menu.classList.remove("is-open");
+      button.setAttribute("aria-expanded", "false");
       var fits = inner.scrollWidth <= inner.clientWidth + 1 && window.innerWidth >= 900;
-      header.classList.remove("is-measuring");
-      if (fits) {
-        header.classList.add("is-wide");
-        if (wasOpen) menu.showPopover();
-      } else {
-        header.classList.remove("is-wide");
-        menu.setAttribute("popover", "auto");
-        if (wasOpen) menu.showPopover();
-      }
+      header.classList.toggle("is-compact", !fits);
     }
 
+    button.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(!menu.classList.contains("is-open"));
+    });
+    document.addEventListener("click", function (e) {
+      if (!menu.classList.contains("is-open")) return;
+      if (e.target.closest("#site-menu") || e.target.closest(".menu-button")) return;
+      setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setOpen(false);
+    });
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setOpen(false);
+    });
+
     if ("ResizeObserver" in window) {
-      var ro = new ResizeObserver(measure);
-      ro.observe(inner);
-      ro.observe(menu);
+      new ResizeObserver(measure).observe(inner);
     }
     window.addEventListener("resize", measure, { passive: true });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     measure();
-
-    menu.addEventListener("click", function (e) {
-      if (e.target.closest("a") && menu.matches(":popover-open")) menu.hidePopover();
-    });
 
     var ticking = false;
     function onScroll() {
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(function () {
-        var y = window.scrollY || document.documentElement.scrollTop;
-        header.classList.toggle("is-scrolled", y > 24);
-        if (progress) {
-          var max = document.documentElement.scrollHeight - window.innerHeight;
-          progress.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + "%";
-        }
+        header.classList.toggle("is-stuck", window.scrollY > 12);
         ticking = false;
       });
     }
@@ -133,51 +126,34 @@
     footerMount.innerHTML = [
       '<footer class="site-footer">',
       '  <div class="container">',
-      '    <div class="footer-top">',
-      '      <div>',
+      '    <div class="footer-main">',
+      '      <div class="footer-brand">',
       '        ' + brand(),
-      '        <p class="footer-statement">Lower power costs. <em>Zero compliance surprises.</em></p>',
+      '        <p>WattWise helps data centres, hotels, hospitals, IT parks and industry pay less for power and stay compliant — with utility-grade expertise on the client side of the table.</p>',
+      '        <div class="footer-social">',
+      '          <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="WattWise on LinkedIn">' + icon("linkedin", "icon--sm") + '</a>',
+      '          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="WattWise on Instagram">' + icon("instagram", "icon--sm") + '</a>',
+      '          <a href="https://x.com" target="_blank" rel="noopener" aria-label="WattWise on X">' + icon("x", "icon--sm") + '</a>',
+      '        </div>',
       '      </div>',
-      '      <div class="footer-news">',
-      '        <h4 class="eyebrow eyebrow--light" style="color:var(--lime)">The power brief</h4>',
-      '        <p style="margin-top:.8rem">One useful read a month on tariffs, open access, solar and the rules that move your power bill.</p>',
-      '        <form class="news-form" id="newsForm">',
-      '          <label class="sr-only" for="newsEmail">Email address</label>',
-      '          <input id="newsEmail" name="email" type="email" placeholder="you@company.com" required>',
-      '          <button class="btn btn--lime btn--sm" type="submit">Subscribe</button>',
-      '        </form>',
-      '        <p class="news-note" id="newsNote">Demo only. No emails will be sent.</p>',
-      '      </div>',
-      '    </div>',
-      '    <div class="footer-cols">',
       '      <div class="footer-col">',
       '        <h4>Company</h4>',
       '        <ul>',
-      '          <li><a href="about.html">About WattWise</a></li>',
-      '          <li><a href="about.html#why">Why WattWise</a></li>',
-      '          <li><a href="about.html#team">Leadership</a></li>',
-      '          <li><a href="insights.html">Insights</a></li>',
+      '          <li><a href="about.html">About us</a></li>',
+      '          <li><a href="about.html#why">Why choose us</a></li>',
+      '          <li><a href="about.html#team">Our team</a></li>',
+      '          <li><a href="insights.html">Blog</a></li>',
       '          <li><a href="contact.html">Contact</a></li>',
       '        </ul>',
       '      </div>',
       '      <div class="footer-col">',
       '        <h4>Services</h4>',
       '        <ul>',
-      '          <li><a href="services.html#bill">Bill optimization</a></li>',
       '          <li><a href="services.html#audits">Energy &amp; safety audits</a></li>',
+      '          <li><a href="services.html#bill">Bill optimization</a></li>',
       '          <li><a href="services.html#infrastructure">Power infrastructure</a></li>',
       '          <li><a href="services.html#compliance">Compliance &amp; closure</a></li>',
       '          <li><a href="services.html#solar">Solar, open access &amp; EV</a></li>',
-      '        </ul>',
-      '      </div>',
-      '      <div class="footer-col">',
-      '        <h4>Explore</h4>',
-      '        <ul>',
-      '          <li><a href="index.html#results">Client results</a></li>',
-      '          <li><a href="index.html#sectors">Sectors we serve</a></li>',
-      '          <li><a href="index.html#process">How we work</a></li>',
-      '          <li><a href="services.html#faq">FAQs</a></li>',
-      '          <li><a href="contact.html">Free bill review</a></li>',
       '        </ul>',
       '      </div>',
       '      <div class="footer-col">',
@@ -187,15 +163,9 @@
       '    </div>',
       '    <div class="footer-bottom">',
       '      <span>&copy; <span id="year">2026</span> WattWise Consulting. Demo concept — a fictional brand.</span>',
-      '      <div class="footer-social">',
-      '        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="WattWise on LinkedIn">' + icon("linkedin", "icon--sm") + '</a>',
-      '        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="WattWise on Instagram">' + icon("instagram", "icon--sm") + '</a>',
-      '        <a href="https://x.com" target="_blank" rel="noopener" aria-label="WattWise on X">' + icon("x", "icon--sm") + '</a>',
-      '      </div>',
-      '      <div class="footer-legal"><a href="index.html">Home</a><a href="contact.html">Contact</a></div>',
+      '      <nav aria-label="Footer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="insights.html">Blog</a></nav>',
       '    </div>',
-      '    <p class="footer-disclaimer" style="padding-bottom:1.5rem;font-size:.65rem;color:rgba(244,240,231,.35);max-width:70ch">Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims.</p>',
-      '    <div class="footer-word" aria-hidden="true">WATTWISE</div>',
+      '    <p class="footer-disclaimer">Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Forms are front-end only — nothing is stored or sent.</p>',
       '  </div>',
       '</footer>'
     ].join("\n");
