@@ -1718,6 +1718,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 @media (max-width: 760px) {
+  .hero-banner::before {
+    background:
+      linear-gradient(180deg, rgba(10, 42, 59, 0.92) 0%, rgba(10, 42, 59, 0.88) 55%, rgba(10, 42, 59, 0.72) 100%);
+  }
   .topbar-tag { display: none; }
   .topbar-inner { justify-content: center; gap: 1.25rem; }
   .hero-banner__inner { padding-block: 3rem 4rem; }
