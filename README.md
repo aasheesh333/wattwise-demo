@@ -3,9 +3,12 @@
 A client-ready demo concept for a pan-India power-consulting business.
 
 - Static site: plain HTML, CSS and vanilla JS. No build step.
-- Pages: `index.html`, `services.html`, `about.html`, `insights.html`, `contact.html`, `404.html`, plus four insight articles.
-- Assets: `assets/css/styles.css`, `assets/js/{layout,site,icons}.js`, `assets/img/`.
+- Pages: `index.html`, `services.html`, `about.html`, `insights.html`, `contact.html`, `solar-calculator.html`, `404.html`, plus four insight articles.
+- Policy pages: `privacy-policy.html`, `terms-and-conditions.html`, `cookie-policy.html`, `disclaimer.html`.
+- Assets: `assets/css/styles.css`, `assets/js/{layout,site,icons,solar-calculator}.js`, `assets/img/`.
 - Copy deck: `COPY.md`.
+
+The solar calculator is a front-end estimate only. It uses state-level generation and tariff assumptions, is not a quotation, and does not send or store inputs.
 
 ## Local preview
 

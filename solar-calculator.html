@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar Savings Calculator — System Size, Subsidy &amp; Payback | WattWise</title>
+  <meta name="description" content="Estimate your solar system size, generation, project cost, subsidy, savings, payback and CO₂ offset. Enter a monthly bill, monthly units or shadow-free roof area.">
+  <meta name="theme-color" content="#eb7734">
+  <meta property="og:title" content="Solar Savings Calculator | WattWise">
+  <meta property="og:description" content="See what your roof could save — system size, generation, subsidy, payback and 25-year savings in under a minute.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/solar-farm.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/solar-farm.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="calculator">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="page-head__media" aria-hidden="true">
+        <img src="assets/img/solar-farm.jpg" alt="" width="1600" height="1067" fetchpriority="high">
+      </div>
+      <div class="container page-head__inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+          <span aria-current="page">Solar calculator</span>
+        </nav>
+        <h1 id="page-title">Solar savings, <em>without the guesswork.</em></h1>
+        <p class="page-head__sub">Enter your bill, units or shadow-free roof area. Get an indicative system size, generation, cost, subsidy, savings and payback in seconds.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="calculator-grid">
+          <div class="calc-card">
+            <div class="calc-card__head">
+              <p class="eyebrow">Your inputs</p>
+              <h2 id="calc-title">Build your estimate</h2>
+              <p>Pick one starting number. You can edit the suggested tariff to match your bill.</p>
+            </div>
+
+            <form class="calc-form" id="solarForm" novalidate aria-labelledby="calc-title">
+              <p class="calc-error-summary" id="calcError" role="alert" hidden></p>
+
+              <fieldset class="calc-fieldset">
+                <legend><span>01</span> Start with one number</legend>
+
+                <div class="calc-methods" role="radiogroup" aria-label="Calculation method">
+                  <label class="calc-method">
+                    <input class="sr-only" type="radio" name="method" value="bill" checked>
+                    <span>Monthly bill</span>
+                  </label>
+                  <label class="calc-method">
+                    <input class="sr-only" type="radio" name="method" value="units">
+                    <span>Monthly units</span>
+                  </label>
+                  <label class="calc-method">
+                    <input class="sr-only" type="radio" name="method" value="area">
+                    <span>Roof area</span>
+                  </label>
+                </div>
+
+                <div class="calc-inputs">
+                  <div class="field calc-input" data-method-panel="bill">
+                    <label for="monthlyBill">Average monthly electricity bill</label>
+                    <div class="input-affix">
+                      <span class="input-affix__lead">₹</span>
+                      <input id="monthlyBill" name="monthlyBill" type="number" inputmode="decimal" min="1000" max="100000000" step="1000" required placeholder="e.g. 500000" aria-describedby="billHelp billError">
+                    </div>
+                    <p class="field-help" id="billHelp">One month's total bill, including demand and energy charges.</p>
+                    <p class="field-error" id="billError" hidden></p>
+                  </div>
+
+                  <div class="field calc-input" data-method-panel="units" hidden>
+                    <label for="monthlyUnits">Average monthly consumption</label>
+                    <div class="input-affix">
+                      <input id="monthlyUnits" name="monthlyUnits" type="number" inputmode="decimal" min="100" max="5000000" step="100" required placeholder="e.g. 45000" aria-describedby="unitsHelp unitsError" disabled>
+                      <span class="input-affix__trail">kWh</span>
+                    </div>
+                    <p class="field-help" id="unitsHelp">Find this on your bill as "units consumed" or "kWh".</p>
+                    <p class="field-error" id="unitsError" hidden></p>
+                  </div>
+
+                  <div class="field calc-input" data-method-panel="area" hidden>
+                    <label for="roofArea">Shadow-free roof area</label>
+                    <div class="calc-inline">
+                      <div class="input-affix">
+                        <input id="roofArea" name="roofArea" type="number" inputmode="decimal" min="100" max="1000000" step="100" required placeholder="e.g. 12000" aria-describedby="areaHelp areaError" disabled>
+                        <span class="input-affix__trail" id="areaSuffix">sq ft</span>
+                      </div>
+                      <select id="areaUnit" name="areaUnit" aria-label="Roof area unit" disabled>
+                        <option value="sqft">sq ft</option>
+                        <option value="sqm">sq m</option>
+                      </select>
+                    </div>
+                    <p class="field-help" id="areaHelp">About 100 sq ft of shadow-free roof per kW.</p>
+                    <p class="field-error" id="areaError" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="calc-fieldset">
+                <legend><span>02</span> Location and connection</legend>
+                <div class="calc-row">
+                  <div class="field">
+                    <label for="state">State / UT</label>
+                    <select id="state" name="state">
+                      <option value="Andaman &amp; Nicobar Islands">Andaman &amp; Nicobar Islands</option>
+                      <option value="Andhra Pradesh">Andhra Pradesh</option>
+                      <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                      <option value="Assam">Assam</option>
+                      <option value="Bihar">Bihar</option>
+                      <option value="Chandigarh">Chandigarh</option>
+                      <option value="Chhattisgarh">Chhattisgarh</option>
+                      <option value="Dadra &amp; Nagar Haveli and Daman &amp; Diu">Dadra &amp; Nagar Haveli and Daman &amp; Diu</option>
+                      <option value="Delhi">Delhi</option>
+                      <option value="Goa">Goa</option>
+                      <option value="Gujarat">Gujarat</option>
+                      <option value="Haryana">Haryana</option>
+                      <option value="Himachal Pradesh">Himachal Pradesh</option>
+                      <option value="Jammu &amp; Kashmir">Jammu &amp; Kashmir</option>
+                      <option value="Jharkhand">Jharkhand</option>
+                      <option value="Karnataka">Karnataka</option>
+                      <option value="Kerala">Kerala</option>
+                      <option value="Ladakh">Ladakh</option>
+                      <option value="Lakshadweep">Lakshadweep</option>
+                      <option value="Madhya Pradesh">Madhya Pradesh</option>
+                      <option value="Maharashtra" selected>Maharashtra</option>
+                      <option value="Manipur">Manipur</option>
+                      <option value="Meghalaya">Meghalaya</option>
+                      <option value="Mizoram">Mizoram</option>
+                      <option value="Nagaland">Nagaland</option>
+                      <option value="Odisha">Odisha</option>
+                      <option value="Puducherry">Puducherry</option>
+                      <option value="Punjab">Punjab</option>
+                      <option value="Rajasthan">Rajasthan</option>
+                      <option value="Sikkim">Sikkim</option>
+                      <option value="Tamil Nadu">Tamil Nadu</option>
+                      <option value="Telangana">Telangana</option>
+                      <option value="Tripura">Tripura</option>
+                      <option value="Uttar Pradesh">Uttar Pradesh</option>
+                      <option value="Uttarakhand">Uttarakhand</option>
+                      <option value="West Bengal">West Bengal</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="category">Customer category</label>
+                    <select id="category" name="category">
+                      <option value="commercial" selected>Commercial</option>
+                      <option value="industrial">Industrial</option>
+                      <option value="residential">Residential</option>
+                    </select>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="calc-fieldset">
+                <legend><span>03</span> Your tariff</legend>
+                <div class="field">
+                  <label for="tariff">Average electricity tariff</label>
+                  <div class="input-affix">
+                    <span class="input-affix__lead">₹</span>
+                    <input id="tariff" name="tariff" type="number" inputmode="decimal" min="1" max="30" step="0.1" value="11.5" required aria-describedby="tariffHelp tariffError">
+                    <span class="input-affix__trail">/ kWh</span>
+                  </div>
+                  <p class="field-help" id="tariffHelp">Prefilled from your state and category. Adjust it to match the energy charge on your bill.</p>
+                  <p class="field-error" id="tariffError" hidden></p>
+                </div>
+              </fieldset>
+
+              <div class="calc-actions">
+                <button class="btn btn--orange" type="submit">Calculate my savings <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+                <button class="btn btn--outline" type="button" id="calcReset">Start over</button>
+              </div>
+              <p class="calc-note">No sign-up. Nothing is stored or sent. Results are indicative, not a quotation.</p>
+            </form>
+          </div>
+
+          <aside class="calc-results" id="calcResults" aria-labelledby="calc-results-title">
+            <h2 class="sr-only" id="calc-results-title">Your solar estimate</h2>
+            <p class="sr-only" id="calcAnnounce" role="status" aria-live="polite"></p>
+
+            <div class="calc-empty" id="calcEmpty">
+              <span class="calc-empty__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-sun"></use></svg></span>
+              <h3>Your estimate appears here</h3>
+              <p>Enter one number and press calculate. We'll show system size, generation, cost, subsidy, savings, payback and CO<sub>2</sub> avoided.</p>
+              <ul class="calc-empty__list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Built for Indian tariffs and state solar yields</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Residential PM Surya Ghar subsidy included</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> 25-year savings and CO<sub>2</sub> offset</li>
+              </ul>
+            </div>
+
+            <div class="calc-result" id="calcResult" hidden>
+              <p class="eyebrow">Your indicative estimate</p>
+              <h3 class="calc-result__heading" id="resultHeading" tabindex="-1">A solar system sized for your input</h3>
+
+              <div class="calc-result__hero">
+                <span>Recommended solar system</span>
+                <b><span id="resSize">—</span> <small>kW</small></b>
+                <span id="resRoof">— sq ft of shadow-free roof</span>
+              </div>
+
+              <div class="calc-stats">
+                <div class="calc-stat">
+                  <span>Monthly generation</span>
+                  <b id="resMonthlyGen">—</b>
+                </div>
+                <div class="calc-stat">
+                  <span>Annual savings</span>
+                  <b id="resAnnualSavings">—</b>
+                </div>
+                <div class="calc-stat">
+                  <span>Net investment</span>
+                  <b id="resNetCost">—</b>
+                </div>
+                <div class="calc-stat">
+                  <span>Payback</span>
+                  <b id="resPayback">—</b>
+                </div>
+              </div>
+
+              <dl class="calc-breakdown">
+                <div><dt>Annual generation</dt><dd id="resAnnualGen">—</dd></div>
+                <div><dt>25-year generation</dt><dd id="resLifeGen">—</dd></div>
+                <div><dt>Estimated project cost</dt><dd id="resProjectCost">—</dd></div>
+                <div><dt>Subsidy</dt><dd id="resSubsidy">—</dd></div>
+                <div><dt>25-year savings</dt><dd id="resLifeSavings">—</dd></div>
+                <div><dt>CO<sub>2</sub> avoided over 25 years</dt><dd id="resCo2">—</dd></div>
+                <div><dt>Trees equivalent</dt><dd id="resTrees">—</dd></div>
+              </dl>
+
+              <p class="calc-assumption" id="resAssumption">—</p>
+
+              <div class="calc-result__actions">
+                <a class="btn btn--orange btn--sm" href="contact.html?service=solar#enquiry-form">Get a detailed proposal <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+                <a class="link-arrow" href="services.html#solar">How we deliver solar <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grey section--tight" aria-labelledby="assumptions-title">
+      <div class="container">
+        <div class="section-title section-title--left" data-reveal style="max-width:50rem">
+          <p class="eyebrow">How it works</p>
+          <h2 id="assumptions-title">What the calculator assumes</h2>
+          <p>The estimate is deliberately simple. It gives you a defensible starting point — not a substitute for a site survey or a discom feasibility study.</p>
+        </div>
+        <div class="values-grid">
+          <div class="value-card" data-reveal>
+            <span>01</span>
+            <h3>Consumption</h3>
+            <p>Monthly bill or units are annualised. For a bill input, we divide by your tariff to estimate units. The recommended plant is sized to offset that annual consumption.</p>
+          </div>
+          <div class="value-card" data-reveal style="--d:80ms">
+            <span>02</span>
+            <h3>Generation</h3>
+            <p>We use a state-level yield in kWh per kW per day, then multiply across 365 days. Actual yield depends on shading, tilt, module quality and soiling.</p>
+          </div>
+          <div class="value-card" data-reveal style="--d:160ms">
+            <span>03</span>
+            <h3>Cost and subsidy</h3>
+            <p>Project cost is an indicative per-kW benchmark before subsidy. Residential subsidy follows the PM Surya Ghar structure, capped at ₹78,000. Commercial and industrial connections are not eligible for that subsidy.</p>
+          </div>
+          <div class="value-card" data-reveal style="--d:240ms">
+            <span>04</span>
+            <h3>Savings</h3>
+            <p>Annual savings are generation multiplied by your tariff, capped at your annual bill where a bill or units input is used. We do not assume tariff escalation, export income or demand-charge reduction.</p>
+          </div>
+        </div>
+        <p class="calc-disclaimer" data-reveal>Indicative estimate only. Actual generation, tariff, subsidy eligibility, net-metering rules and project cost vary by state, discom and site. This calculator is not a quotation or a guarantee of savings. A WattWise proposal will confirm the numbers against your bill, load profile and roof survey.</p>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <img src="assets/img/solar-farm.jpg" alt="" width="1600" height="1067" loading="lazy">
+      <div class="container cta-strip__inner">
+        <div>
+          <h2>Want a number you can take to your board?</h2>
+          <p>Send us one bill and a roof photo. We'll stress-test the estimate and come back with a written solar proposal.</p>
+        </div>
+        <a class="btn btn--charcoal" href="contact.html?service=solar#enquiry-form">Talk to our solar team <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/icons.js" defer></script>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/solar-calculator.js" defer></script>
+</body>
+</html>

@@ -117,4 +117,14 @@
       quick.reset();
     });
   }
+
+  /* Prefill the contact form service from links such as ?service=solar */
+  var interest = document.getElementById("interest");
+  if (interest && window.URLSearchParams) {
+    var requested = new URLSearchParams(window.location.search).get("service");
+    var allowed = ["bill", "audits", "utility", "solar", "ev", "review"];
+    if (requested && allowed.indexOf(requested) !== -1) {
+      interest.value = requested;
+    }
+  }
 })();

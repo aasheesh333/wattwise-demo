@@ -9,6 +9,7 @@
   var links = [
     { id: "home", label: "Home", href: "index.html" },
     { id: "services", label: "Services", href: "services.html" },
+    { id: "calculator", label: "Solar Calculator", href: "solar-calculator.html" },
     { id: "about", label: "About", href: "about.html" },
     { id: "insights", label: "Blog", href: "insights.html" },
     { id: "contact", label: "Contact", href: "contact.html" }
@@ -149,11 +150,12 @@
       '      <div class="footer-col">',
       '        <h4>Services</h4>',
       '        <ul>',
+      '          <li><a href="services.html#bill">Energy bill optimisation</a></li>',
       '          <li><a href="services.html#audits">Energy &amp; safety audits</a></li>',
-      '          <li><a href="services.html#bill">Bill optimization</a></li>',
-      '          <li><a href="services.html#infrastructure">Power infrastructure</a></li>',
-      '          <li><a href="services.html#compliance">Compliance &amp; closure</a></li>',
-      '          <li><a href="services.html#solar">Solar, open access &amp; EV</a></li>',
+      '          <li><a href="services.html#utility">Utility engagement</a></li>',
+      '          <li><a href="services.html#solar">Solar &amp; renewables</a></li>',
+      '          <li><a href="services.html#ev">EV charging solutions</a></li>',
+      '          <li><a href="solar-calculator.html">Solar savings calculator</a></li>',
       '        </ul>',
       '      </div>',
       '      <div class="footer-col">',
@@ -163,9 +165,9 @@
       '    </div>',
       '    <div class="footer-bottom">',
       '      <span>&copy; <span id="year">2026</span> WattWise Consulting. Demo concept — a fictional brand.</span>',
-      '      <nav aria-label="Footer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="insights.html">Blog</a></nav>',
+      '      <nav aria-label="Footer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="solar-calculator.html">Solar calculator</a><a href="contact.html">Contact</a><a href="insights.html">Blog</a><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a><a href="cookie-policy.html">Cookies</a><a href="disclaimer.html">Disclaimer</a></nav>',
       '    </div>',
-      '    <p class="footer-disclaimer">Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Forms are front-end only — nothing is stored or sent.</p>',
+      '    <p class="footer-disclaimer">Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Solar calculator results are indicative estimates, not quotations. Forms are front-end only — nothing is stored or sent.</p>',
       '  </div>',
       '</footer>'
     ].join("\n");

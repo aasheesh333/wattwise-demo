@@ -13,7 +13,7 @@ Demo concept. Fictional brand, illustrative names, logos, testimonials and metri
 ## 1. Top bar + header
 
 **Top bar:** Power consulting · Pan-India · hello@wattwise.in · +91 22 4000 0000
-**Nav:** Home · Services · About · Blog · Contact
+**Nav:** Home · Services · Solar Calculator · About · Blog · Contact
 **Header CTA:** Get free audit
 
 ---
@@ -41,11 +41,11 @@ At WattWise, we bring together **over 100 years of collective industry experienc
 We specialise in a comprehensive range of services designed to **optimise energy usage, reduce costs and ensure compliance** with industry standards and regulations. Whether you run a data centre, a hotel chain, a hospital or an industrial unit, our solutions are built around your load profile, your tariff and your risk.
 
 **Service list:**
-- Power infrastructure design & supply solutions
-- Electricity bill optimization with discom liaison
-- Comprehensive energy audits & electricity safety audits
-- Regulatory compliance & closure services
-- Solar power, open access and EV charging
+- Energy bill optimisation with discom liaison
+- Energy audits & electrical safety audits
+- Utility engagement & regulatory compliance
+- Solar & renewables projects
+- EV charging power solutions
 
 **CTAs:** About WattWise · View all services
 **Collage:** electrical panel audit · data centre hall · client signing agreement
@@ -60,7 +60,7 @@ We specialise in a comprehensive range of services designed to **optimise energy
 
 1. **Industry-leading expertise** — With decades of experience at some of the largest power companies, our directors offer unmatched knowledge in energy efficiency, power distribution and legal compliance.
 2. **Custom solutions** — We specialise in the specific energy challenges of data centres, hotels, hospitals, developers, IT parks and restaurant chains — where reliability and cost control are paramount.
-3. **Comprehensive energy strategy** — From bill optimization and energy audits to solar power, open access and EV solutions, we help you reduce costs, enhance sustainability and maintain compliance.
+3. **Comprehensive energy strategy** — From bill optimisation and energy audits to utility liaison, solar and EV charging, we help you reduce costs, enhance sustainability and maintain compliance.
 4. **Legal & compliance assurance** — Our expertise ensures your business remains in full compliance with all regulatory requirements, protecting you from costly penalties and inefficiencies.
 
 ---
@@ -71,25 +71,25 @@ We specialise in a comprehensive range of services designed to **optimise energy
 **H2:** Empowering your business with tailored power solutions
 **Sub:** Five connected practices. One accountable partner — from the meter to the boardroom.
 
-### 01 — Comprehensive energy audits & electricity safety audits
-Ensure efficiency, safety and compliance with expert energy and electrical safety audits across your facility.
-**Result:** Audit-ready in 3–4 weeks
-
-### 02 — Electricity bill optimization
-Liaison with MSEDCL, Adani Electricity and other discoms — including application processing, documentation, compliance and site inspection coordination.
+### 01 — Energy Bill Optimisation
+Line-by-line bill reviews, tariff correction, contract-demand right-sizing and discom recovery — run by people who know how utilities calculate charges.
 **Result:** 14–22% average reduction
 
-### 03 — Power infrastructure design & supply solutions
-Design and installation of power distribution networks for efficient energy management — from HT connection to substation.
-**Result:** Single-window delivery
+### 02 — Energy Audit & Electrical Safety Audit
+A combined energy and electrical safety audit that finds waste, risk and non-compliance, with a prioritised action plan and payback for every fix.
+**Result:** Audit-ready in 3–4 weeks
 
-### 04 — Regulatory compliance & closure services
-Ensuring seamless compliance and timely closure for regulatory requirements — with documentation that survives an audit.
-**Result:** Closure-ready files
+### 03 — Utility Engagement & Regulatory Compliance
+New connections, load changes, open access, statutory filings and closure of safety observations — managed end to end with the discom.
+**Result:** Single-window liaison
 
-### 05 — Eco-friendly power: solar, open access & EV charging
-Solar power, open access and electric vehicle charging — modelled for commercial return, not just sustainability reporting.
-**Result:** Up to 40% greener power
+### 04 — Solar & Renewables Projects
+Feasibility, design and delivery supervision for rooftop and ground-mount solar, modelled on your load profile and tariff — not a vendor's brochure.
+**Result:** Design to commissioning
+
+### 05 — EV Charging Power Solutions
+Power-side planning for AC and DC charging hubs — load assessment, discom connection, equipment selection and commissioning.
+**Result:** AC & DC charging
 
 **CTA card:** Not sure where the leak is? Send us last month's bill. We'll come back with the three biggest opportunities — free, within 48 hours.
 
@@ -135,8 +135,9 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 
 1. **How can I reduce my electricity bill by managing my sanctioned load and contract demand?** — Contract demand is capacity you reserve from the discom, and it drives a large part of your fixed charges. We compare 12 months of actual maximum demand against the contracted figure, then right-size the contract with the discom — keeping enough headroom for peak load while removing charges you never use.
 2. **What is open access in the context of electricity, and who can benefit from it?** — Open access lets a large consumer buy power from a generator or trader and have it delivered over the discom's network. Eligibility usually depends on connected load — commonly 1 MW and above, varying by state. The benefit is real only after wheeling, transmission, cross-subsidy and standby charges are modelled against your actual load profile.
-3. **How can power consumption optimization help reduce energy costs?** — Optimisation looks at where energy is actually consumed: load profile, power factor, transformer losses, HVAC and lighting schedules, and idle capacity. Fixing these reduces units consumed and often reduces peak demand too — which lowers both energy and demand charges.
+3. **How can power consumption optimisation help reduce energy costs?** — Optimisation looks at where energy is actually consumed: load profile, power factor, transformer losses, HVAC and lighting schedules, and idle capacity. Fixing these reduces units consumed and often reduces peak demand too — which lowers both energy and demand charges.
 4. **How can an electrical audit help reduce energy consumption and lower electricity bills?** — An electrical safety and energy audit identifies inefficiencies, losses and non-compliance before they become penalties or breakdowns. You get a prioritised action plan with costs, owners and payback periods — so every rupee of investment is tied to a measurable saving or a closed risk.
+5. **How accurate is the solar savings calculator?** — It is an indicative estimate built from your bill, units or roof area, your state's solar generation and an editable tariff. It does not replace a site survey. A detailed proposal will confirm shadow-free area, structural readiness, net-metering limits and final project cost.
 
 ---
 
@@ -146,9 +147,9 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 **H2:** Dedicated professionals committed to your vision
 **Sub:** Senior practitioners, not account managers. The people who scope your engagement stay on it.
 
-- **Anil Deshmukh** — Managing Partner — 28 years across commercial and regulatory roles in a leading Maharashtra discom. Leads bill optimization and discom strategy. *Bill optimization · Discom liaison*
+- **Anil Deshmukh** — Managing Partner — 28 years across commercial and regulatory roles in a leading Maharashtra discom. Leads bill optimisation and discom strategy. *Bill optimisation · Discom liaison*
 - **Meera Iyer** — Head of Audits — 22 years in power systems, electrical safety and industrial energy management. Leads audit design and field delivery. *Energy audits · Safety compliance*
-- **Rohit Khanna** — Head of Regulatory — 25 years in discom compliance and statutory closure. Leads authority liaison, documentation and open-access filings. *Regulatory closure · Open access*
+- **Rohit Khanna** — Head of Regulatory — 25 years in discom compliance and statutory closure. Leads authority liaison, documentation and open-access filings. *Utility engagement · Regulatory compliance*
 
 **Note:** Leadership profiles are illustrative for this demo.
 
@@ -174,7 +175,7 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 **H2:** Explore the latest in power and compliance
 **Sub:** Practical reads on tariffs, open access, solar and the rules that move your power bill.
 
-1. **The 7 line items we check before we touch your tariff** — Bill optimization · 6 min
+1. **The 7 line items we check before we touch your tariff** — Bill optimisation · 6 min
 2. **Open access, explained without the jargon** — Open access · 5 min
 3. **Solar isn't the savings. The tariff design is.** — Solar · 7 min
 4. **The compliance calendar every facility head should keep** — Compliance · 4 min
@@ -194,10 +195,10 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 **Brand line:** WattWise helps data centres, hotels, hospitals, IT parks and industry pay less for power and stay compliant — with utility-grade expertise on the client side of the table.
 
 **Company:** About us · Why choose us · Our team · Blog · Contact
-**Services:** Energy & safety audits · Bill optimization · Power infrastructure · Compliance & closure · Solar, open access & EV
+**Services:** Energy bill optimisation · Energy & safety audits · Utility engagement · Solar & renewables · EV charging · Solar savings calculator
 **Head office:** Level 7, One BKC, G Block, Bandra Kurla Complex, Mumbai, Maharashtra 400051 · hello@wattwise.in · +91 22 4000 0000
 
-**Disclaimer:** Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Forms are front-end only — nothing is stored or sent.
+**Disclaimer:** Client names, logos, testimonials and performance figures shown on this demo site are illustrative placeholders, not verified claims. Solar calculator results are indicative estimates, not quotations. Forms are front-end only — nothing is stored or sent.
 
 ---
 
@@ -215,7 +216,7 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 
 **Timeline:** 2016 founded in Mumbai · 2018 first 100 bill reviews · 2020 audit and compliance teams launch · 2023 open access and solar advisory crosses 1 GW · 2026 500+ audits, four offices
 
-**Credentials:** Former discom commercial heads · Electrical safety audit practice · Solar and open-access advisory · Regulatory closure specialists · Written scope and evidence files
+**Credentials:** Former discom commercial heads · Electrical safety audit practice · Solar and renewables advisory · Regulatory closure specialists · Written scope and evidence files
 
 ---
 
@@ -226,7 +227,7 @@ Solar power, open access and electric vehicle charging — modelled for commerci
 **Note:** Wrong tariff, inflated contract demand, unclaimed credits, incomplete safety files. We fix the paperwork, the physics and the relationship with the discom — in one engagement.
 
 Each service row carries: number, title, description, six capability points, a result badge and a single CTA.
-**FAQs:** five questions (bill review turnaround, discom coverage, engagement cost, open access, compliance closure).
+**FAQs:** six questions (bill review turnaround, discom coverage, engagement cost, open access, compliance closure, solar and EV delivery).
 
 ---
 
@@ -242,6 +243,45 @@ Each service row carries: number, title, description, six capability points, a r
 **Promises:** A partner reads every enquiry · Reply within one business day · NDA available on request
 
 **What happens next:** We read the bill · We reply in a day · We scope the work · We deliver
+
+**Service options:** Energy Bill Optimisation · Energy Audit & Electrical Safety Audit · Utility Engagement & Regulatory Compliance · Solar & Renewables Projects · EV Charging Power Solutions · Not sure — review my bill first
+
+---
+
+## 16A. Solar calculator
+
+**Home promo eyebrow:** Solar calculator
+**Home promo H2:** See what your roof could save — in under a minute.
+**Home promo sub:** Enter a monthly bill, monthly units or shadow-free roof area. The calculator estimates system size, generation, project cost, subsidy, payback and 25-year savings.
+**Home promo points:** No sign-up · Uses your state's solar generation and tariff · Residential subsidy built in
+**Home promo CTA:** Calculate my solar savings
+**Home promo card:** Illustrative result — 120 kW recommended system · 1,62,000 kWh/year · ₹18.4 L annual savings · 3.2 years payback. Sample output only.
+
+**Page H1:** Solar savings, *without the guesswork.*
+**Page sub:** Enter your bill, units or shadow-free roof area. Get an indicative system size, generation, cost, subsidy, savings and payback in seconds.
+
+**Form steps:** 01 Start with one number (monthly bill / monthly units / roof area) · 02 Location and connection (state/UT, commercial/industrial/residential) · 03 Your tariff (editable, prefilled)
+**Primary button:** Calculate my savings
+**Secondary button:** Start over
+**Form note:** No sign-up. Nothing is stored or sent. Results are indicative, not a quotation.
+
+**Result labels:** Recommended solar system · shadow-free roof · monthly generation · annual savings · net investment · payback · annual generation · 25-year generation · estimated project cost · subsidy · 25-year savings · CO₂ avoided · trees equivalent.
+**Result CTA:** Get a detailed proposal
+**Result link:** How we deliver solar
+
+**Assumptions copy:** State-level yield in kWh per kW per day × 365. Bill input is converted to units using the tariff. Project cost is an indicative per-kW benchmark before subsidy. Residential subsidy follows the PM Surya Ghar structure, capped at ₹78,000; commercial and industrial connections are not eligible. Savings do not assume tariff escalation, export income or demand-charge reduction.
+**Disclaimer:** Indicative estimate only. Actual generation, tariff, subsidy eligibility, net-metering rules and project cost vary by state, discom and site. This calculator is not a quotation or a guarantee of savings. A WattWise proposal will confirm the numbers against your bill, load profile and roof survey.
+
+---
+
+## 16B. Policy pages
+
+- **Privacy Policy** — personal information, purpose, consent, sharing, retention, security, cookies, rights, grievance officer.
+- **Terms & Conditions** — website use, enquiries, service proposals, intellectual property, disclaimers, liability, governing law (Mumbai).
+- **Cookie Policy** — no advertising/analytics cookies currently; essential functionality only; browser controls; future analytics consent.
+- **Disclaimer** — no professional advice; indicative savings and calculator outputs; no guarantee of eligibility or approval; illustrative demo content.
+
+All policy pages carry **Last updated 6 December 2026** and the standard HQ contact block.
 
 ---
 

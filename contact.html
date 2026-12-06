@@ -37,7 +37,7 @@
 
     <section class="section">
       <div class="container contact-grid">
-        <div class="form-card" data-reveal>
+        <div class="form-card" id="enquiry-form" data-reveal>
           <h2>Start with one bill</h2>
           <p>A few details are enough. No pitch decks, no obligation.</p>
 
@@ -80,12 +80,12 @@
                 <label for="interest">What do you need?</label>
                 <select id="interest" name="interest" required>
                   <option value="" selected disabled>Select a service</option>
-                  <option>Comprehensive energy &amp; safety audits</option>
-                  <option>Electricity bill optimization</option>
-                  <option>Power infrastructure design &amp; supply</option>
-                  <option>Regulatory compliance &amp; closure</option>
-                  <option>Solar, open access &amp; EV charging</option>
-                  <option>Not sure — review my bill first</option>
+                  <option value="bill">Energy Bill Optimisation</option>
+                  <option value="audits">Energy Audit &amp; Electrical Safety Audit</option>
+                  <option value="utility">Utility Engagement &amp; Regulatory Compliance</option>
+                  <option value="solar">Solar &amp; Renewables Projects</option>
+                  <option value="ev">EV Charging Power Solutions</option>
+                  <option value="review">Not sure — review my bill first</option>
                 </select>
               </div>
             </div>
@@ -160,11 +160,11 @@
                 <span><a href="mailto:bills@wattwise.in">bills@wattwise.in</a></span>
               </div>
               <div class="contact-dept">
-                <b>Audits &amp; compliance</b>
+                <b>Audits &amp; utility compliance</b>
                 <span><a href="mailto:audits@wattwise.in">audits@wattwise.in</a></span>
               </div>
               <div class="contact-dept">
-                <b>Solar &amp; open access</b>
+                <b>Solar &amp; renewables</b>
                 <span><a href="mailto:green@wattwise.in">green@wattwise.in</a></span>
               </div>
             </div>
